@@ -8,7 +8,7 @@ import { gerenciadorMCP, inicializarMCPs } from './mcp-manager';
 const app = express();
 
 // Definindo a porta do servidor
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 3403;
 
 // Middlewares
 // CORS: permite que o frontend faça requisições para esta API
