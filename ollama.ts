@@ -3,7 +3,7 @@
 // URL base do Ollama
 // Importante: Centralizamos a configuração aqui para facilitar mudanças futuras
 //
-const OLLAMA_BASE_URL = 'http://localhost:11434';
+const OLLAMA_BASE_URL = process.env.OLLAMA_URL || process.env.OLLAMA_BASE_URL || 'http://localhost:11434';
 //
 // Interface para tipar a requisição ao Ollama
 // Isso nos ajuda a ter autocompletar e evitar erros de digitação

@@ -490,7 +490,7 @@ async function inicializarMCPs(): Promise<void> {
     id: 'academia-remota-sse',
     nome: 'Academia MCP Remoto (SSE)',
     tipo: 'sse',
-    url: process.env.MCP_URL_ACADEMIA || 'http://localhost:3401/mcp', // URL do endpoint SSE (DEVE incluir /mcp)
+    url: process.env.MCP_SERVER_URL ? `${process.env.MCP_SERVER_URL}/mcp` : (process.env.MCP_URL_ACADEMIA || 'http://localhost:3401/mcp'), // URL do endpoint SSE (DEVE incluir /mcp)
     versao: '1.0.0',
     idioma: 'pt-br',
     dominios: ['exercicios', 'treinos', 'musculacao'],

@@ -6,7 +6,7 @@
  */
 
 // URL da nova API de embeddings
-const EMBEDDINGS_API_URL = process.env.EMBEDDINGS_API_URL || 'http://localhost:3402/api/embeddings';
+const EMBEDDINGS_API_URL = process.env.RAG_SERVER_URL || process.env.EMBEDDINGS_API_URL || 'http://localhost:3402/api/embeddings';
 console.log(`[API::rag.ts]Usando EMBEDDINGS_API_URL: ${EMBEDDINGS_API_URL}`);
 
 /**
